@@ -37,7 +37,7 @@ export default function Home() {
         </h1>
       </section>
 
-      <section className="mx-auto w-full max-w-3xl px-6 pt-10 animate-in fade-in-0 slide-in-from-bottom-2 duration-700 delay-1000 fill-mode-both">
+      <section className="mx-auto w-full max-w-3xl px-6 pt-4 animate-in fade-in-0 slide-in-from-bottom-2 duration-700 delay-1000 fill-mode-both">
         <div className="flex flex-col gap-5 rounded-2xl bg-background/55 px-4 py-5 text-lg leading-8 text-foreground/85 backdrop-blur-md sm:text-xl sm:leading-9">
           <p>
             Recent advances in user modeling make it feasible to conduct
@@ -81,7 +81,7 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="mx-auto mt-auto w-full max-w-3xl px-6 py-8 animate-in fade-in-0 slide-in-from-bottom-2 duration-700 delay-[1500ms] fill-mode-both">
+      <div className="mx-auto w-full max-w-3xl px-6 pt-4 pb-8 animate-in fade-in-0 slide-in-from-bottom-2 duration-700 delay-[1500ms] fill-mode-both">
         <CopyBibtex bibtex={BIBTEX} />
       </div>
     </>
